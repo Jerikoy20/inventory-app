@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { supabase } from '../../lib/supabase';
+import { supabase } from '../../Lib/supabase';
 import { X } from 'lucide-react';
 
 export default function AddItemModal({ isOpen, onClose, onAdded }) {
