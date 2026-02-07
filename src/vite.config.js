@@ -7,7 +7,7 @@ export default defineConfig({
         react(),
         VitePWA({
             registerType: 'autoUpdate',
-            includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
+            // We removed the 'includeAssets' line so it won't look for local files
             manifest: {
                 name: 'Inventory System',
                 short_name: 'Inventory',
@@ -15,12 +15,13 @@ export default defineConfig({
                 theme_color: '#ffffff',
                 icons: [
                     {
-                        src: 'pwa-192x192.png',
+                        // We are using a direct link to an online image
+                        src: 'https://cdn-icons-png.flaticon.com/128/1040/1040253.png',
                         sizes: '192x192',
                         type: 'image/png'
                     },
                     {
-                        src: 'pwa-512x512.png',
+                        src: 'https://cdn-icons-png.flaticon.com/512/1040/1040253.png',
                         sizes: '512x512',
                         type: 'image/png'
                     }
